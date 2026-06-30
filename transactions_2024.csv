@@ -1,0 +1,501 @@
+Date,Merchant,Category,Amount Out,Amount In,Balance,Transaction Type,Currency,City,Payment Method,Notes
+2024-01-01,Electricity Bill,Utilities,697.11,,0,Debit,GEL,Kutaisi,Mastercard,Monthly subscription
+2024-01-01,Aversi Pharmacy,Health,320.42,,0,Debit,GEL,Rustavi,Visa Card,Vacation spending
+2024-01-02,Concert Ticket,Entertainment,206.62,,0,Debit,GEL,Kutaisi,Mastercard,Emergency purchase
+2024-01-02,Family Transfer,Transfer,762.2,,0,Debit,GEL,Rustavi,Cash,Regular payment
+2024-01-02,Hospital Fee,Health,602.49,,0,Debit,GEL,Batumi,Cash,Birthday gift
+2024-01-02,SPAR,Food & Drink,771.22,,879.97,Debit,GEL,Batumi,Cash,
+2024-01-03,Bank Transfer,Transfer,581.53,,0,Debit,GEL,Batumi,Mastercard,Vacation spending
+2024-01-05,Concert Ticket,Entertainment,423.66,,0,Debit,GEL,Rustavi,Mobile Payment,Weekly groceries
+2024-01-07,Steam Games,Entertainment,317.39,,0,Debit,GEL,Tbilisi,Mastercard,
+2024-01-07,Carrefour,Food & Drink,285.92,,0,Debit,GEL,Tbilisi,Mastercard,Emergency purchase
+2024-01-08,Electricity Bill,Utilities,264.38,,0,Debit,GEL,Kutaisi,Mobile Payment,One-time purchase
+2024-01-10,Steam Games,Entertainment,504.83,,0,Debit,GEL,Rustavi,Mobile Payment,
+2024-01-11,Local Restaurant,Food & Drink,347.89,,0,Debit,GEL,Tbilisi,Mobile Payment,Regular payment
+2024-01-13,Wolt,Food & Drink,310.67,,0,Debit,GEL,Kutaisi,Visa Card,One-time purchase
+2024-01-14,Aversi Pharmacy,Health,391.3,,0,Debit,GEL,Batumi,Mobile Payment,Monthly subscription
+2024-01-15,Amazon,Shopping,269.43,,0,Debit,GEL,Tbilisi,Mobile Payment,
+2024-01-18,IT Step Academy,Education,560.67,,387.65,Debit,GEL,Batumi,Mobile Payment,
+2024-01-18,Book Store,Shopping,74.78,,0,Debit,GEL,Tbilisi,Mastercard,Monthly subscription
+2024-01-19,Amazon,Shopping,20.52,,0,Debit,GEL,Tbilisi,Mobile Payment,Regular payment
+2024-01-20,Local Restaurant,Food & Drink,296.42,,0,Debit,GEL,Kutaisi,Mobile Payment,Vacation spending
+2024-01-20,Yandex Go,Transport,61.27,,0,Debit,GEL,Rustavi,Cash,
+2024-01-21,Mobile Top-up,Utilities,197.43,,34.81,Debit,GEL,Tbilisi,Cash,
+2024-01-21,Wolt,Food & Drink,766.62,,0,Debit,GEL,Tbilisi,Mobile Payment,One-time purchase
+2024-01-22,Gym Membership,Health,622.94,,0,Debit,GEL,Tbilisi,Cash,Emergency purchase
+2024-01-22,Dentist Clinic,Health,666.44,,0,Debit,GEL,Tbilisi,Mastercard,Work expense
+2024-01-22,P2P Transfer,Transfer,,2174.72,2174.72,Credit,GEL,Tbilisi,Mobile Payment,Emergency purchase
+2024-01-22,IT Step Academy,Education,44.39,,1499.37,Debit,GEL,Batumi,Visa Card,Emergency purchase
+2024-01-25,Online Subscription,Education,588.68,,970.76,Debit,GEL,Tbilisi,Visa Card,Birthday gift
+2024-01-25,Parking Fee,Transport,781.12,,0,Debit,GEL,Rustavi,Cash,Work expense
+2024-01-25,Aversi Pharmacy,Health,154.68,,0,Debit,GEL,Tbilisi,Cash,One-time purchase
+2024-01-26,Book Store,Shopping,304.13,,0,Debit,GEL,Tbilisi,Visa Card,Birthday gift
+2024-01-26,H&M,Shopping,716.05,,0,Debit,GEL,Batumi,Visa Card,
+2024-01-27,Eurohomemarket,Shopping,363.54,,0,Debit,GEL,Rustavi,Mobile Payment,Monthly subscription
+2024-01-29,H&M,Shopping,277.2,,0,Debit,GEL,Kutaisi,Visa Card,Birthday gift
+2024-01-29,Mobile Top-up,Utilities,437.62,,0,Debit,GEL,Tbilisi,Mobile Payment,
+2024-01-30,Bolt Food,Food & Drink,160.55,,0,Debit,GEL,Tbilisi,Mobile Payment,Emergency purchase
+2024-01-31,Electricity Bill,Utilities,699.23,,0,Debit,GEL,Rustavi,Mastercard,Work expense
+2024-02-01,Cafe Costa,Food & Drink,616.87,,0,Debit,GEL,Kutaisi,Mastercard,
+2024-02-01,Book Purchase,Education,571.3,,0,Debit,GEL,Tbilisi,Visa Card,Vacation spending
+2024-02-02,IT Step Academy,Education,543.28,,0,Debit,GEL,Rustavi,Mastercard,
+2024-02-02,Steam Games,Entertainment,275.31,,0,Debit,GEL,Tbilisi,Cash,Regular payment
+2024-02-02,Family Transfer,Transfer,652.27,,0,Debit,GEL,Tbilisi,Mobile Payment,
+2024-02-02,Book Store,Shopping,439.93,,837.4,Debit,GEL,Kutaisi,Visa Card,Birthday gift
+2024-02-02,Local Restaurant,Food & Drink,723.92,,0,Debit,GEL,Rustavi,Visa Card,Monthly subscription
+2024-02-03,Amazon,Shopping,752.58,,0,Debit,GEL,Rustavi,Cash,One-time purchase
+2024-02-03,Book Purchase,Education,780.23,,0,Debit,GEL,Rustavi,Mastercard,Regular payment
+2024-02-03,Concert Ticket,Entertainment,216.84,,0,Debit,GEL,Tbilisi,Visa Card,Emergency purchase
+2024-02-03,P2P Transfer,Transfer,,1262.56,1262.56,Credit,GEL,Tbilisi,Cash,Vacation spending
+2024-02-04,Bank Transfer,Transfer,297.83,,2128.84,Debit,GEL,Batumi,Cash,
+2024-02-04,Steam Games,Entertainment,79.53,,0,Debit,GEL,Tbilisi,Mobile Payment,Birthday gift
+2024-02-06,Spotify,Entertainment,281.26,,0,Debit,GEL,Tbilisi,Mastercard,
+2024-02-07,Fuel Station BP,Transport,125.9,,0,Debit,GEL,Rustavi,Mastercard,One-time purchase
+2024-02-08,Fuel Station LUKOIL,Transport,638.71,,0,Debit,GEL,Rustavi,Cash,Emergency purchase
+2024-02-09,Cinema Amirani,Entertainment,447.93,,0,Debit,GEL,Kutaisi,Mobile Payment,
+2024-02-09,H&M,Shopping,564.95,,0,Debit,GEL,Rustavi,Cash,
+2024-02-10,Salary,Transfer,,1589.5,1589.5,Credit,GEL,Tbilisi,Visa Card,
+2024-02-10,Hospital Fee,Health,254.26,,0,Debit,GEL,Tbilisi,Cash,
+2024-02-11,Carrefour,Food & Drink,168.51,,0,Debit,GEL,Kutaisi,Visa Card,Vacation spending
+2024-02-12,Gym Membership,Health,368.06,,0,Debit,GEL,Tbilisi,Mobile Payment,Regular payment
+2024-02-13,Book Purchase,Education,721.78,,0,Debit,GEL,Tbilisi,Cash,
+2024-02-13,Cinema Amirani,Entertainment,211.14,,0,Debit,GEL,Tbilisi,Visa Card,Work expense
+2024-02-14,Eurohomemarket,Shopping,332.52,,0,Debit,GEL,Tbilisi,Mastercard,
+2024-02-14,Gas Bill,Utilities,378.34,,0,Debit,GEL,Tbilisi,Mastercard,
+2024-02-14,Amazon,Shopping,49.2,,0,Debit,GEL,Rustavi,Visa Card,Emergency purchase
+2024-02-14,Wolt,Food & Drink,738.44,,0,Debit,GEL,Tbilisi,Visa Card,
+2024-02-15,Salary,Transfer,2.92,,2912.14,Debit,GEL,Tbilisi,Visa Card,Regular payment
+2024-02-16,Concert Ticket,Entertainment,361.71,,0,Debit,GEL,Batumi,Mobile Payment,
+2024-02-16,Pharmacy GPC,Health,478.89,,0,Debit,GEL,Tbilisi,Visa Card,
+2024-02-16,Mobile Top-up,Utilities,122.75,,686.81,Debit,GEL,Tbilisi,Mastercard,Vacation spending
+2024-02-17,Starbucks,Food & Drink,288.17,,582.41,Debit,GEL,Tbilisi,Visa Card,One-time purchase
+2024-02-17,Mobile Top-up,Utilities,552.21,,0,Debit,GEL,Rustavi,Visa Card,
+2024-02-19,Gym Membership,Health,92.64,,0,Debit,GEL,Tbilisi,Cash,One-time purchase
+2024-02-19,Bolt Food,Food & Drink,72.71,,0,Debit,GEL,Tbilisi,Visa Card,
+2024-02-19,Zara,Shopping,617.67,,0,Debit,GEL,Tbilisi,Visa Card,Weekly groceries
+2024-02-20,Netflix,Entertainment,185.6,,0,Debit,GEL,Kutaisi,Cash,
+2024-02-21,McDonald's,Food & Drink,762.84,,0,Debit,GEL,Batumi,Cash,
+2024-02-22,Cinema Amirani,Entertainment,54.27,,0,Debit,GEL,Batumi,Mobile Payment,
+2024-02-22,P2P Transfer,Transfer,539.99,,0,Debit,GEL,Tbilisi,Mastercard,Emergency purchase
+2024-02-23,Bus Ticket,Transport,114.38,,0,Debit,GEL,Tbilisi,Mobile Payment,
+2024-02-24,Starbucks,Food & Drink,421.22,,0,Debit,GEL,Tbilisi,Mobile Payment,Monthly subscription
+2024-02-24,SPAR,Food & Drink,76.9,,0,Debit,GEL,Rustavi,Mobile Payment,Work expense
+2024-02-24,Water Bill,Utilities,655.73,,0,Debit,GEL,Tbilisi,Cash,Weekly groceries
+2024-02-25,Steam Games,Entertainment,322.36,,0,Debit,GEL,Rustavi,Mastercard,Weekly groceries
+2024-02-26,Book Store,Shopping,274.06,,0,Debit,GEL,Tbilisi,Visa Card,Weekly groceries
+2024-02-26,Family Transfer,Transfer,761.93,,0,Debit,GEL,Rustavi,Mastercard,One-time purchase
+2024-02-26,P2P Transfer,Transfer,238.29,,0,Debit,GEL,Tbilisi,Visa Card,
+2024-02-27,Concert Ticket,Entertainment,144.0,,0,Debit,GEL,Rustavi,Cash,Regular payment
+2024-02-27,Bolt,Transport,418.32,,0,Debit,GEL,Tbilisi,Mastercard,
+2024-02-27,Udemy Course,Education,586.71,,0,Debit,GEL,Tbilisi,Mastercard,Emergency purchase
+2024-02-28,Spotify,Entertainment,3.3,,1496.07,Debit,GEL,Tbilisi,Visa Card,
+2024-03-01,Concert Ticket,Entertainment,448.16,,0,Debit,GEL,Tbilisi,Visa Card,
+2024-03-01,Cafe Costa,Food & Drink,484.01,,0,Debit,GEL,Tbilisi,Mobile Payment,
+2024-03-02,Internet MagtiCom,Utilities,593.98,,0,Debit,GEL,Batumi,Cash,Birthday gift
+2024-03-03,SPAR,Food & Drink,237.52,,0,Debit,GEL,Tbilisi,Cash,Emergency purchase
+2024-03-03,Fuel Station LUKOIL,Transport,60.12,,0,Debit,GEL,Tbilisi,Cash,
+2024-03-04,Bolt,Transport,303.91,,0,Debit,GEL,Tbilisi,Mobile Payment,One-time purchase
+2024-03-06,Netflix,Entertainment,149.5,,0,Debit,GEL,Kutaisi,Cash,Regular payment
+2024-03-06,Netflix,Entertainment,168.46,,0,Debit,GEL,Rustavi,Visa Card,Regular payment
+2024-03-06,Carrefour,Food & Drink,587.28,,0,Debit,GEL,Rustavi,Cash,
+2024-03-08,Hospital Fee,Health,759.39,,0,Debit,GEL,Rustavi,Mobile Payment,Weekly groceries
+2024-03-09,Mobile Top-up,Utilities,779.35,,0,Debit,GEL,Batumi,Visa Card,Birthday gift
+2024-03-09,Fuel Station LUKOIL,Transport,488.68,,0,Debit,GEL,Kutaisi,Visa Card,Monthly subscription
+2024-03-10,Pharmacy GPC,Health,23.26,,0,Debit,GEL,Rustavi,Mobile Payment,Birthday gift
+2024-03-11,Netflix,Entertainment,766.38,,0,Debit,GEL,Batumi,Mobile Payment,Weekly groceries
+2024-03-13,Starbucks,Food & Drink,244.24,,0,Debit,GEL,Tbilisi,Mobile Payment,Monthly subscription
+2024-03-16,SPAR,Food & Drink,740.49,,0,Debit,GEL,Rustavi,Mobile Payment,
+2024-03-17,Book Purchase,Education,598.78,,0,Debit,GEL,Tbilisi,Mastercard,Monthly subscription
+2024-03-17,Online Subscription,Education,146.59,,0,Debit,GEL,Tbilisi,Visa Card,Regular payment
+2024-03-19,Eurohomemarket,Shopping,3.11,,0,Debit,GEL,Rustavi,Mastercard,Vacation spending
+2024-03-19,Gas Bill,Utilities,666.57,,0,Debit,GEL,Tbilisi,Visa Card,
+2024-03-22,Bolt,Transport,536.94,,0,Debit,GEL,Tbilisi,Mastercard,Work expense
+2024-03-22,Wolt,Food & Drink,16.79,,0,Debit,GEL,Tbilisi,Mobile Payment,Vacation spending
+2024-03-22,Internet MagtiCom,Utilities,111.76,,0,Debit,GEL,Tbilisi,Mobile Payment,Regular payment
+2024-03-24,IT Step Academy,Education,138.07,,0,Debit,GEL,Tbilisi,Mobile Payment,One-time purchase
+2024-03-25,Udemy Course,Education,197.17,,0,Debit,GEL,Tbilisi,Visa Card,Monthly subscription
+2024-03-26,Udemy Course,Education,616.88,,0,Debit,GEL,Tbilisi,Visa Card,One-time purchase
+2024-03-27,Bolt Food,Food & Drink,73.99,,524.42,Debit,GEL,Tbilisi,Visa Card,Weekly groceries
+2024-03-27,Amazon,Shopping,5.69,,0,Debit,GEL,Tbilisi,Cash,One-time purchase
+2024-03-28,Water Bill,Utilities,523.53,,1651.19,Debit,GEL,Batumi,Visa Card,Vacation spending
+2024-03-29,Water Bill,Utilities,462.93,,0,Debit,GEL,Tbilisi,Mastercard,Monthly subscription
+2024-03-30,Freelance Payment,Transfer,149.73,,0,Debit,GEL,Rustavi,Mobile Payment,Work expense
+2024-04-01,Gas Bill,Utilities,490.3,,0,Debit,GEL,Kutaisi,Visa Card,Weekly groceries
+2024-04-01,Starbucks,Food & Drink,59.73,,0,Debit,GEL,Tbilisi,Mastercard,Birthday gift
+2024-04-02,Freelance Payment,Transfer,,870.58,870.58,Credit,GEL,Kutaisi,Cash,Monthly subscription
+2024-04-02,Bolt Food,Food & Drink,115.31,,0,Debit,GEL,Tbilisi,Visa Card,Birthday gift
+2024-04-02,Hospital Fee,Health,159.76,,0,Debit,GEL,Kutaisi,Cash,Vacation spending
+2024-04-02,Bolt Food,Food & Drink,706.95,,0,Debit,GEL,Kutaisi,Visa Card,Regular payment
+2024-04-03,Book Purchase,Education,84.44,,0,Debit,GEL,Tbilisi,Cash,
+2024-04-03,Udemy Course,Education,662.38,,0,Debit,GEL,Kutaisi,Cash,Vacation spending
+2024-04-04,Cafe Costa,Food & Drink,554.94,,0,Debit,GEL,Kutaisi,Mobile Payment,One-time purchase
+2024-04-04,Book Purchase,Education,411.81,,0,Debit,GEL,Kutaisi,Visa Card,Regular payment
+2024-04-05,IT Step Academy,Education,290.99,,0,Debit,GEL,Kutaisi,Cash,
+2024-04-07,Netflix,Entertainment,508.04,,16.38,Debit,GEL,Kutaisi,Mastercard,One-time purchase
+2024-04-07,Bolt,Transport,375.29,,0,Debit,GEL,Tbilisi,Mobile Payment,Monthly subscription
+2024-04-07,Netflix,Entertainment,329.34,,0,Debit,GEL,Tbilisi,Visa Card,Monthly subscription
+2024-04-07,Cafe Costa,Food & Drink,796.28,,0,Debit,GEL,Tbilisi,Mobile Payment,
+2024-04-07,Book Purchase,Education,204.07,,0,Debit,GEL,Kutaisi,Mobile Payment,
+2024-04-09,Parking Fee,Transport,407.34,,1088.73,Debit,GEL,Rustavi,Mastercard,Regular payment
+2024-04-10,Bus Ticket,Transport,573.7,,0,Debit,GEL,Tbilisi,Cash,
+2024-04-11,Salary,Transfer,472.62,,0,Debit,GEL,Tbilisi,Visa Card,
+2024-04-11,Pharmacy GPC,Health,112.11,,0,Debit,GEL,Kutaisi,Mobile Payment,Birthday gift
+2024-04-11,Internet MagtiCom,Utilities,79.06,,0,Debit,GEL,Tbilisi,Cash,
+2024-04-12,Spotify,Entertainment,21.65,,0,Debit,GEL,Batumi,Mastercard,Birthday gift
+2024-04-13,Mobile Top-up,Utilities,705.55,,0,Debit,GEL,Kutaisi,Cash,Vacation spending
+2024-04-15,Mobile Top-up,Utilities,214.43,,0,Debit,GEL,Kutaisi,Mobile Payment,Vacation spending
+2024-04-15,Aversi Pharmacy,Health,541.99,,0,Debit,GEL,Tbilisi,Mobile Payment,Regular payment
+2024-04-18,Family Transfer,Transfer,535.96,,0,Debit,GEL,Tbilisi,Cash,
+2024-04-19,H&M,Shopping,306.3,,0,Debit,GEL,Batumi,Mobile Payment,Vacation spending
+2024-04-19,Carrefour,Food & Drink,214.7,,0,Debit,GEL,Batumi,Cash,
+2024-04-20,Electronics Store,Shopping,624.9,,0,Debit,GEL,Rustavi,Cash,Vacation spending
+2024-04-20,Bus Ticket,Transport,51.01,,0,Debit,GEL,Kutaisi,Cash,One-time purchase
+2024-04-20,P2P Transfer,Transfer,728.93,,0,Debit,GEL,Batumi,Visa Card,Emergency purchase
+2024-04-22,Glovo,Food & Drink,223.8,,2287.65,Debit,GEL,Tbilisi,Mobile Payment,
+2024-04-22,McDonald's,Food & Drink,712.21,,258.55,Debit,GEL,Rustavi,Cash,Birthday gift
+2024-04-22,Cafe Costa,Food & Drink,16.59,,0,Debit,GEL,Tbilisi,Mastercard,Monthly subscription
+2024-04-22,KFC,Food & Drink,183.04,,0,Debit,GEL,Tbilisi,Mastercard,One-time purchase
+2024-04-23,Gas Bill,Utilities,127.3,,0,Debit,GEL,Tbilisi,Mobile Payment,Vacation spending
+2024-04-24,Hospital Fee,Health,788.97,,0,Debit,GEL,Tbilisi,Mastercard,
+2024-04-24,Fuel Station LUKOIL,Transport,700.56,,0,Debit,GEL,Batumi,Visa Card,Weekly groceries
+2024-04-27,Spotify,Entertainment,412.0,,1287.38,Debit,GEL,Tbilisi,Visa Card,Monthly subscription
+2024-04-27,Concert Ticket,Entertainment,671.43,,0,Debit,GEL,Rustavi,Mobile Payment,Regular payment
+2024-04-27,Wolt,Food & Drink,194.77,,387.64,Debit,GEL,Batumi,Cash,
+2024-04-27,Electronics Store,Shopping,189.77,,0,Debit,GEL,Tbilisi,Mastercard,Emergency purchase
+2024-04-28,Udemy Course,Education,578.17,,0,Debit,GEL,Kutaisi,Mobile Payment,Birthday gift
+2024-04-28,Cinema Amirani,Entertainment,466.54,,0,Debit,GEL,Rustavi,Mobile Payment,Monthly subscription
+2024-04-29,Electricity Bill,Utilities,230.91,,0,Debit,GEL,Batumi,Cash,Monthly subscription
+2024-04-30,Fuel Station LUKOIL,Transport,647.32,,0,Debit,GEL,Tbilisi,Mobile Payment,
+2024-04-30,Dentist Clinic,Health,797.41,,0,Debit,GEL,Tbilisi,Cash,Work expense
+2024-04-30,Salary,Transfer,173.5,,0,Debit,GEL,Kutaisi,Mobile Payment,
+2024-05-01,Amazon,Shopping,165.76,,0,Debit,GEL,Batumi,Visa Card,Work expense
+2024-05-04,Dentist Clinic,Health,783.67,,0,Debit,GEL,Tbilisi,Cash,
+2024-05-04,Spotify,Entertainment,10.85,,0,Debit,GEL,Kutaisi,Mobile Payment,Emergency purchase
+2024-05-05,Pharmacy GPC,Health,537.1,,0,Debit,GEL,Tbilisi,Mobile Payment,
+2024-05-05,Freelance Payment,Transfer,636.86,,0,Debit,GEL,Tbilisi,Cash,Monthly subscription
+2024-05-05,Carrefour,Food & Drink,518.14,,0,Debit,GEL,Rustavi,Cash,
+2024-05-06,Netflix,Entertainment,681.92,,0,Debit,GEL,Kutaisi,Mobile Payment,
+2024-05-06,Amazon,Shopping,263.27,,0,Debit,GEL,Kutaisi,Mastercard,Regular payment
+2024-05-06,Eurohomemarket,Shopping,503.72,,0,Debit,GEL,Tbilisi,Cash,Vacation spending
+2024-05-06,Hospital Fee,Health,318.34,,0,Debit,GEL,Tbilisi,Mastercard,
+2024-05-07,Online Subscription,Education,253.52,,0,Debit,GEL,Rustavi,Cash,One-time purchase
+2024-05-08,Starbucks,Food & Drink,176.4,,0,Debit,GEL,Kutaisi,Mobile Payment,Vacation spending
+2024-05-09,Electricity Bill,Utilities,2.95,,2511.45,Debit,GEL,Kutaisi,Cash,Regular payment
+2024-05-09,Gym Membership,Health,141.45,,0,Debit,GEL,Rustavi,Mastercard,
+2024-05-10,Parking Fee,Transport,415.69,,0,Debit,GEL,Rustavi,Visa Card,Work expense
+2024-05-11,Gym Membership,Health,440.95,,2559.05,Debit,GEL,Batumi,Visa Card,
+2024-05-11,IT Step Academy,Education,413.27,,0,Debit,GEL,Tbilisi,Cash,Work expense
+2024-05-11,Netflix,Entertainment,16.19,,0,Debit,GEL,Batumi,Mastercard,
+2024-05-12,Bolt,Transport,98.41,,0,Debit,GEL,Batumi,Cash,Emergency purchase
+2024-05-12,Steam Games,Entertainment,333.76,,0,Debit,GEL,Tbilisi,Mastercard,
+2024-05-12,Pharmacy GPC,Health,716.2,,0,Debit,GEL,Tbilisi,Cash,Weekly groceries
+2024-05-13,Spotify,Entertainment,551.21,,0,Debit,GEL,Tbilisi,Cash,Regular payment
+2024-05-13,Gas Bill,Utilities,173.32,,0,Debit,GEL,Tbilisi,Mobile Payment,Weekly groceries
+2024-05-13,Eurohomemarket,Shopping,209.71,,670.26,Debit,GEL,Rustavi,Cash,Regular payment
+2024-05-14,Fuel Station BP,Transport,483.16,,0,Debit,GEL,Tbilisi,Cash,
+2024-05-14,P2P Transfer,Transfer,739.6,,0,Debit,GEL,Tbilisi,Mastercard,Regular payment
+2024-05-15,Concert Ticket,Entertainment,176.81,,0,Debit,GEL,Tbilisi,Mastercard,Work expense
+2024-05-17,Dentist Clinic,Health,29.78,,0,Debit,GEL,Rustavi,Visa Card,
+2024-05-18,Dentist Clinic,Health,58.47,,0,Debit,GEL,Tbilisi,Mobile Payment,Emergency purchase
+2024-05-19,Bolt,Transport,290.64,,0,Debit,GEL,Batumi,Cash,Weekly groceries
+2024-05-21,Eurohomemarket,Shopping,647.01,,0,Debit,GEL,Tbilisi,Mastercard,Vacation spending
+2024-05-22,Bank Transfer,Transfer,407.18,,1880.47,Debit,GEL,Tbilisi,Cash,Vacation spending
+2024-05-22,Bolt Food,Food & Drink,141.96,,0,Debit,GEL,Tbilisi,Cash,
+2024-05-23,Netflix,Entertainment,771.44,,0,Debit,GEL,Tbilisi,Visa Card,
+2024-05-24,IT Step Academy,Education,268.13,,0,Debit,GEL,Batumi,Mastercard,Birthday gift
+2024-05-26,Bus Ticket,Transport,730.19,,0,Debit,GEL,Kutaisi,Mobile Payment,Emergency purchase
+2024-05-26,Dentist Clinic,Health,602.12,,0,Debit,GEL,Batumi,Mobile Payment,
+2024-05-26,Concert Ticket,Entertainment,505.07,,0,Debit,GEL,Batumi,Cash,Weekly groceries
+2024-05-27,Salary,Transfer,697.51,,0,Debit,GEL,Tbilisi,Cash,Monthly subscription
+2024-05-29,Spotify,Entertainment,44.65,,2514.4,Debit,GEL,Tbilisi,Cash,Vacation spending
+2024-05-29,Amazon,Shopping,3.7,,254.85,Debit,GEL,Tbilisi,Visa Card,Monthly subscription
+2024-05-29,H&M,Shopping,155.89,,0,Debit,GEL,Tbilisi,Visa Card,Weekly groceries
+2024-05-29,Pharmacy GPC,Health,759.38,,0,Debit,GEL,Tbilisi,Visa Card,Weekly groceries
+2024-05-30,Udemy Course,Education,18.21,,0,Debit,GEL,Kutaisi,Visa Card,One-time purchase
+2024-05-30,Salary,Transfer,137.46,,0,Debit,GEL,Tbilisi,Visa Card,Emergency purchase
+2024-06-01,Bolt,Transport,541.3,,0,Debit,GEL,Tbilisi,Visa Card,Regular payment
+2024-06-02,Salary,Transfer,610.6,,0,Debit,GEL,Tbilisi,Visa Card,
+2024-06-02,Steam Games,Entertainment,151.25,,0,Debit,GEL,Batumi,Mobile Payment,Emergency purchase
+2024-06-03,H&M,Shopping,643.96,,0,Debit,GEL,Kutaisi,Cash,Birthday gift
+2024-06-04,KFC,Food & Drink,5.05,,0,Debit,GEL,Rustavi,Mobile Payment,
+2024-06-04,Cinema Amirani,Entertainment,51.98,,0,Debit,GEL,Tbilisi,Visa Card,
+2024-06-04,Fuel Station BP,Transport,413.75,,0,Debit,GEL,Tbilisi,Visa Card,One-time purchase
+2024-06-06,Local Restaurant,Food & Drink,126.44,,0,Debit,GEL,Batumi,Cash,
+2024-06-06,Pharmacy GPC,Health,208.9,,0,Debit,GEL,Tbilisi,Mastercard,Weekly groceries
+2024-06-06,Electricity Bill,Utilities,36.67,,0,Debit,GEL,Tbilisi,Mobile Payment,Monthly subscription
+2024-06-06,Freelance Payment,Transfer,294.7,,0,Debit,GEL,Rustavi,Cash,Weekly groceries
+2024-06-07,McDonald's,Food & Drink,772.27,,0,Debit,GEL,Kutaisi,Mastercard,
+2024-06-07,Concert Ticket,Entertainment,52.14,,0,Debit,GEL,Batumi,Mobile Payment,Work expense
+2024-06-08,Spotify,Entertainment,133.3,,0,Debit,GEL,Kutaisi,Mastercard,
+2024-06-09,IT Step Academy,Education,114.57,,0,Debit,GEL,Rustavi,Visa Card,
+2024-06-09,Yandex Go,Transport,275.62,,0,Debit,GEL,Tbilisi,Mastercard,Birthday gift
+2024-06-09,Electricity Bill,Utilities,56.43,,0,Debit,GEL,Rustavi,Cash,Birthday gift
+2024-06-10,Fuel Station BP,Transport,1.62,,0,Debit,GEL,Tbilisi,Visa Card,Weekly groceries
+2024-06-10,Gas Bill,Utilities,484.99,,0,Debit,GEL,Tbilisi,Visa Card,Emergency purchase
+2024-06-13,Local Restaurant,Food & Drink,321.05,,0,Debit,GEL,Tbilisi,Visa Card,Weekly groceries
+2024-06-13,SPAR,Food & Drink,124.01,,0,Debit,GEL,Tbilisi,Mastercard,
+2024-06-14,Water Bill,Utilities,747.44,,0,Debit,GEL,Batumi,Mobile Payment,Regular payment
+2024-06-14,Pharmacy GPC,Health,364.28,,0,Debit,GEL,Kutaisi,Visa Card,Regular payment
+2024-06-15,Bus Ticket,Transport,516.93,,0,Debit,GEL,Rustavi,Cash,Regular payment
+2024-06-16,Steam Games,Entertainment,8.39,,0,Debit,GEL,Tbilisi,Cash,
+2024-06-17,Gas Bill,Utilities,116.16,,0,Debit,GEL,Tbilisi,Visa Card,One-time purchase
+2024-06-17,Salary,Transfer,121.94,,0,Debit,GEL,Tbilisi,Mobile Payment,
+2024-06-20,Amazon,Shopping,235.38,,232.24,Debit,GEL,Kutaisi,Mastercard,Emergency purchase
+2024-06-22,Yandex Go,Transport,588.75,,0,Debit,GEL,Rustavi,Mobile Payment,Monthly subscription
+2024-06-23,Netflix,Entertainment,272.71,,0,Debit,GEL,Tbilisi,Mastercard,
+2024-06-25,Steam Games,Entertainment,351.68,,0,Debit,GEL,Rustavi,Mastercard,Birthday gift
+2024-06-25,SPAR,Food & Drink,55.29,,304.03,Debit,GEL,Tbilisi,Mastercard,Regular payment
+2024-06-25,Electricity Bill,Utilities,568.75,,0,Debit,GEL,Batumi,Cash,Work expense
+2024-06-25,Cinema Amirani,Entertainment,529.8,,0,Debit,GEL,Kutaisi,Mobile Payment,Vacation spending
+2024-06-28,Hospital Fee,Health,651.9,,0,Debit,GEL,Tbilisi,Cash,
+2024-06-29,Book Store,Shopping,289.91,,0,Debit,GEL,Kutaisi,Visa Card,Weekly groceries
+2024-06-30,Concert Ticket,Entertainment,484.8,,0,Debit,GEL,Tbilisi,Mastercard,One-time purchase
+2024-07-01,Netflix,Entertainment,268.88,,0,Debit,GEL,Tbilisi,Visa Card,Regular payment
+2024-07-02,Netflix,Entertainment,387.21,,875.35,Debit,GEL,Rustavi,Mobile Payment,
+2024-07-03,IT Step Academy,Education,486.51,,0,Debit,GEL,Kutaisi,Visa Card,Monthly subscription
+2024-07-03,Cinema Amirani,Entertainment,325.73,,0,Debit,GEL,Batumi,Mobile Payment,
+2024-07-07,Cinema Amirani,Entertainment,439.98,,317.47,Debit,GEL,Tbilisi,Visa Card,Emergency purchase
+2024-07-09,Bus Ticket,Transport,685.55,,0,Debit,GEL,Kutaisi,Visa Card,
+2024-07-09,H&M,Shopping,85.59,,0,Debit,GEL,Rustavi,Cash,Regular payment
+2024-07-10,Udemy Course,Education,58.98,,0,Debit,GEL,Tbilisi,Cash,Weekly groceries
+2024-07-10,Bolt,Transport,706.04,,0,Debit,GEL,Tbilisi,Cash,Regular payment
+2024-07-11,Book Purchase,Education,739.85,,0,Debit,GEL,Batumi,Cash,
+2024-07-12,Fuel Station LUKOIL,Transport,316.53,,0,Debit,GEL,Tbilisi,Visa Card,Work expense
+2024-07-12,Fuel Station BP,Transport,444.03,,0,Debit,GEL,Rustavi,Cash,
+2024-07-13,Steam Games,Entertainment,681.76,,0,Debit,GEL,Batumi,Cash,
+2024-07-13,Electricity Bill,Utilities,794.02,,0,Debit,GEL,Rustavi,Visa Card,Regular payment
+2024-07-14,IT Step Academy,Education,115.84,,1559.44,Debit,GEL,Rustavi,Visa Card,Monthly subscription
+2024-07-14,KFC,Food & Drink,50.86,,0,Debit,GEL,Batumi,Mastercard,Regular payment
+2024-07-17,Gas Bill,Utilities,61.31,,0,Debit,GEL,Tbilisi,Mobile Payment,Regular payment
+2024-07-17,Bank Transfer,Transfer,520.86,,0,Debit,GEL,Tbilisi,Mastercard,Vacation spending
+2024-07-17,Netflix,Entertainment,722.38,,866.44,Debit,GEL,Kutaisi,Mobile Payment,
+2024-07-18,Bolt,Transport,270.17,,0,Debit,GEL,Tbilisi,Cash,
+2024-07-19,Book Store,Shopping,518.18,,0,Debit,GEL,Rustavi,Mobile Payment,
+2024-07-19,P2P Transfer,Transfer,,2546.64,2546.64,Credit,GEL,Batumi,Visa Card,Emergency purchase
+2024-07-19,Carrefour,Food & Drink,689.06,,186.29,Debit,GEL,Tbilisi,Mobile Payment,Birthday gift
+2024-07-20,Bus Ticket,Transport,319.29,,0,Debit,GEL,Tbilisi,Mastercard,Monthly subscription
+2024-07-21,IT Step Academy,Education,699.01,,0,Debit,GEL,Kutaisi,Mobile Payment,
+2024-07-22,Amazon,Shopping,411.34,,0,Debit,GEL,Tbilisi,Mastercard,Work expense
+2024-07-23,Online Subscription,Education,546.41,,0,Debit,GEL,Tbilisi,Visa Card,Vacation spending
+2024-07-23,Mobile Top-up,Utilities,89.24,,0,Debit,GEL,Tbilisi,Cash,Weekly groceries
+2024-07-24,Dentist Clinic,Health,736.85,,0,Debit,GEL,Tbilisi,Visa Card,
+2024-07-25,Fuel Station LUKOIL,Transport,208.02,,0,Debit,GEL,Tbilisi,Visa Card,Weekly groceries
+2024-07-25,Internet MagtiCom,Utilities,575.99,,0,Debit,GEL,Batumi,Visa Card,Work expense
+2024-07-26,Udemy Course,Education,62.29,,0,Debit,GEL,Tbilisi,Visa Card,
+2024-07-28,IT Step Academy,Education,465.98,,0,Debit,GEL,Rustavi,Cash,Birthday gift
+2024-07-29,Aversi Pharmacy,Health,787.25,,0,Debit,GEL,Rustavi,Mastercard,Weekly groceries
+2024-07-29,Salary,Transfer,603.03,,67.23,Debit,GEL,Tbilisi,Cash,Monthly subscription
+2024-07-30,Cinema Amirani,Entertainment,358.18,,0,Debit,GEL,Tbilisi,Mastercard,One-time purchase
+2024-07-30,Book Store,Shopping,315.29,,0,Debit,GEL,Tbilisi,Mobile Payment,
+2024-07-30,Book Purchase,Education,138.69,,0,Debit,GEL,Tbilisi,Mobile Payment,Regular payment
+2024-08-02,Mobile Top-up,Utilities,682.24,,0,Debit,GEL,Tbilisi,Cash,Work expense
+2024-08-02,Steam Games,Entertainment,669.23,,467.62,Debit,GEL,Batumi,Cash,
+2024-08-02,Gym Membership,Health,456.19,,0,Debit,GEL,Kutaisi,Mastercard,Emergency purchase
+2024-08-05,Fuel Station LUKOIL,Transport,411.09,,0,Debit,GEL,Rustavi,Cash,
+2024-08-05,Family Transfer,Transfer,,772.84,772.84,Credit,GEL,Kutaisi,Visa Card,
+2024-08-06,P2P Transfer,Transfer,,1675.28,1675.28,Credit,GEL,Rustavi,Visa Card,One-time purchase
+2024-08-06,Fuel Station LUKOIL,Transport,7.52,,1277.33,Debit,GEL,Tbilisi,Mobile Payment,Emergency purchase
+2024-08-07,Aversi Pharmacy,Health,245.57,,0,Debit,GEL,Batumi,Mobile Payment,
+2024-08-07,IT Step Academy,Education,178.01,,0,Debit,GEL,Batumi,Mobile Payment,Regular payment
+2024-08-08,Electricity Bill,Utilities,551.76,,0,Debit,GEL,Tbilisi,Visa Card,Vacation spending
+2024-08-09,Gym Membership,Health,656.17,,0,Debit,GEL,Tbilisi,Cash,Regular payment
+2024-08-09,Amazon,Shopping,111.44,,0,Debit,GEL,Tbilisi,Mobile Payment,Monthly subscription
+2024-08-09,Online Subscription,Education,369.7,,0,Debit,GEL,Kutaisi,Cash,Monthly subscription
+2024-08-09,SPAR,Food & Drink,665.33,,0,Debit,GEL,Rustavi,Visa Card,
+2024-08-12,Gym Membership,Health,191.7,,0,Debit,GEL,Batumi,Mastercard,Emergency purchase
+2024-08-13,Spotify,Entertainment,742.87,,0,Debit,GEL,Tbilisi,Cash,One-time purchase
+2024-08-13,Netflix,Entertainment,675.91,,0,Debit,GEL,Tbilisi,Mastercard,
+2024-08-13,Freelance Payment,Transfer,504.88,,0,Debit,GEL,Tbilisi,Cash,
+2024-08-13,Book Store,Shopping,498.53,,0,Debit,GEL,Tbilisi,Cash,Emergency purchase
+2024-08-14,H&M,Shopping,106.46,,0,Debit,GEL,Tbilisi,Visa Card,
+2024-08-15,P2P Transfer,Transfer,,540.28,540.28,Credit,GEL,Batumi,Mastercard,
+2024-08-15,Mobile Top-up,Utilities,472.27,,0,Debit,GEL,Batumi,Mobile Payment,Weekly groceries
+2024-08-16,Parking Fee,Transport,346.01,,0,Debit,GEL,Tbilisi,Visa Card,Vacation spending
+2024-08-16,McDonald's,Food & Drink,74.84,,0,Debit,GEL,Rustavi,Cash,Regular payment
+2024-08-16,Book Store,Shopping,690.53,,0,Debit,GEL,Batumi,Mobile Payment,Emergency purchase
+2024-08-17,Pharmacy GPC,Health,97.53,,0,Debit,GEL,Rustavi,Mastercard,Work expense
+2024-08-19,Concert Ticket,Entertainment,52.56,,0,Debit,GEL,Rustavi,Visa Card,Weekly groceries
+2024-08-19,Internet MagtiCom,Utilities,620.47,,0,Debit,GEL,Kutaisi,Mastercard,
+2024-08-19,Mobile Top-up,Utilities,591.02,,0,Debit,GEL,Batumi,Mobile Payment,
+2024-08-19,Dentist Clinic,Health,474.93,,1767.86,Debit,GEL,Tbilisi,Cash,Weekly groceries
+2024-08-20,Steam Games,Entertainment,398.5,,0,Debit,GEL,Tbilisi,Cash,Monthly subscription
+2024-08-20,Salary,Transfer,791.07,,0,Debit,GEL,Tbilisi,Mastercard,
+2024-08-20,Cinema Amirani,Entertainment,358.94,,0,Debit,GEL,Tbilisi,Mastercard,
+2024-08-20,Netflix,Entertainment,76.45,,0,Debit,GEL,Kutaisi,Mastercard,Regular payment
+2024-08-21,Salary,Transfer,204.67,,482.14,Debit,GEL,Tbilisi,Cash,Vacation spending
+2024-08-22,Aversi Pharmacy,Health,688.97,,598.41,Debit,GEL,Kutaisi,Mobile Payment,Vacation spending
+2024-08-22,Glovo,Food & Drink,237.01,,0,Debit,GEL,Tbilisi,Visa Card,Vacation spending
+2024-08-23,Hospital Fee,Health,458.9,,0,Debit,GEL,Rustavi,Mastercard,
+2024-08-26,Parking Fee,Transport,146.5,,0,Debit,GEL,Tbilisi,Cash,Birthday gift
+2024-08-28,Salary,Transfer,234.71,,0,Debit,GEL,Rustavi,Visa Card,Work expense
+2024-08-28,Local Restaurant,Food & Drink,716.78,,0,Debit,GEL,Rustavi,Visa Card,
+2024-08-29,Dentist Clinic,Health,125.71,,0,Debit,GEL,Tbilisi,Mastercard,Monthly subscription
+2024-08-29,Salary,Transfer,,2915.06,2915.06,Credit,GEL,Tbilisi,Visa Card,Birthday gift
+2024-08-30,Parking Fee,Transport,330.06,,536.38,Debit,GEL,Tbilisi,Mobile Payment,Weekly groceries
+2024-08-31,Online Subscription,Education,328.72,,0,Debit,GEL,Batumi,Mobile Payment,
+2024-08-31,Online Subscription,Education,704.64,,0,Debit,GEL,Batumi,Visa Card,Emergency purchase
+2024-09-01,Pharmacy GPC,Health,471.62,,0,Debit,GEL,Kutaisi,Visa Card,
+2024-09-01,P2P Transfer,Transfer,,2278.12,2278.12,Credit,GEL,Tbilisi,Visa Card,
+2024-09-04,Amazon,Shopping,711.45,,0,Debit,GEL,Tbilisi,Mobile Payment,
+2024-09-04,Udemy Course,Education,501.41,,0,Debit,GEL,Tbilisi,Cash,Birthday gift
+2024-09-05,Udemy Course,Education,154.04,,0,Debit,GEL,Batumi,Visa Card,Work expense
+2024-09-05,Eurohomemarket,Shopping,478.08,,0,Debit,GEL,Tbilisi,Cash,Emergency purchase
+2024-09-06,Fuel Station LUKOIL,Transport,32.54,,1847.93,Debit,GEL,Tbilisi,Mobile Payment,Emergency purchase
+2024-09-06,Gym Membership,Health,488.9,,0,Debit,GEL,Kutaisi,Mastercard,Vacation spending
+2024-09-06,McDonald's,Food & Drink,538.44,,0,Debit,GEL,Tbilisi,Mobile Payment,One-time purchase
+2024-09-07,Eurohomemarket,Shopping,17.11,,1071.62,Debit,GEL,Batumi,Visa Card,
+2024-09-08,Amazon,Shopping,739.83,,0,Debit,GEL,Tbilisi,Visa Card,Birthday gift
+2024-09-08,KFC,Food & Drink,782.49,,0,Debit,GEL,Rustavi,Mobile Payment,
+2024-09-09,Hospital Fee,Health,171.22,,0,Debit,GEL,Kutaisi,Mastercard,One-time purchase
+2024-09-09,H&M,Shopping,193.59,,0,Debit,GEL,Kutaisi,Visa Card,
+2024-09-09,Pharmacy GPC,Health,508.95,,0,Debit,GEL,Tbilisi,Mobile Payment,
+2024-09-10,Aversi Pharmacy,Health,386.1,,1742.74,Debit,GEL,Batumi,Mobile Payment,Work expense
+2024-09-10,Bus Ticket,Transport,696.21,,0,Debit,GEL,Tbilisi,Visa Card,Vacation spending
+2024-09-11,IT Step Academy,Education,539.5,,0,Debit,GEL,Tbilisi,Mastercard,Weekly groceries
+2024-09-13,Gym Membership,Health,131.64,,1309.09,Debit,GEL,Tbilisi,Mobile Payment,
+2024-09-13,H&M,Shopping,90.24,,0,Debit,GEL,Tbilisi,Visa Card,Weekly groceries
+2024-09-13,Internet MagtiCom,Utilities,734.29,,0,Debit,GEL,Batumi,Mobile Payment,One-time purchase
+2024-09-14,Glovo,Food & Drink,304.56,,0,Debit,GEL,Tbilisi,Visa Card,Emergency purchase
+2024-09-15,Gas Bill,Utilities,688.87,,0,Debit,GEL,Batumi,Mastercard,Regular payment
+2024-09-16,Parking Fee,Transport,633.1,,0,Debit,GEL,Tbilisi,Visa Card,One-time purchase
+2024-09-16,Electronics Store,Shopping,721.78,,0,Debit,GEL,Tbilisi,Mastercard,One-time purchase
+2024-09-17,Hospital Fee,Health,784.26,,0,Debit,GEL,Tbilisi,Cash,Weekly groceries
+2024-09-17,McDonald's,Food & Drink,697.32,,0,Debit,GEL,Kutaisi,Cash,Regular payment
+2024-09-18,P2P Transfer,Transfer,655.94,,0,Debit,GEL,Batumi,Mastercard,Regular payment
+2024-09-18,Steam Games,Entertainment,224.1,,1543.76,Debit,GEL,Tbilisi,Cash,
+2024-09-20,Freelance Payment,Transfer,,809.56,809.56,Credit,GEL,Kutaisi,Cash,Emergency purchase
+2024-09-21,Wolt,Food & Drink,226.71,,0,Debit,GEL,Batumi,Mastercard,Birthday gift
+2024-09-22,Starbucks,Food & Drink,756.08,,0,Debit,GEL,Tbilisi,Mastercard,Birthday gift
+2024-09-22,Netflix,Entertainment,600.05,,0,Debit,GEL,Tbilisi,Visa Card,
+2024-09-22,Water Bill,Utilities,322.63,,1955.49,Debit,GEL,Kutaisi,Mobile Payment,
+2024-09-24,Salary,Transfer,381.76,,0,Debit,GEL,Batumi,Mobile Payment,
+2024-09-24,IT Step Academy,Education,738.92,,0,Debit,GEL,Batumi,Cash,
+2024-09-26,Udemy Course,Education,793.84,,2035.72,Debit,GEL,Batumi,Cash,Vacation spending
+2024-09-26,Internet MagtiCom,Utilities,40.01,,0,Debit,GEL,Tbilisi,Mobile Payment,
+2024-09-30,Spotify,Entertainment,600.75,,0,Debit,GEL,Tbilisi,Cash,Monthly subscription
+2024-09-30,Steam Games,Entertainment,332.38,,0,Debit,GEL,Tbilisi,Visa Card,Monthly subscription
+2024-10-01,Water Bill,Utilities,573.32,,0,Debit,GEL,Batumi,Visa Card,Birthday gift
+2024-10-01,McDonald's,Food & Drink,517.35,,0,Debit,GEL,Batumi,Cash,Birthday gift
+2024-10-01,H&M,Shopping,147.11,,0,Debit,GEL,Kutaisi,Mobile Payment,
+2024-10-02,Dentist Clinic,Health,261.97,,0,Debit,GEL,Batumi,Mobile Payment,Weekly groceries
+2024-10-02,Cafe Costa,Food & Drink,409.64,,0,Debit,GEL,Kutaisi,Mastercard,Monthly subscription
+2024-10-02,Internet MagtiCom,Utilities,350.88,,0,Debit,GEL,Tbilisi,Visa Card,Regular payment
+2024-10-02,H&M,Shopping,22.54,,0,Debit,GEL,Kutaisi,Mobile Payment,Weekly groceries
+2024-10-03,Hospital Fee,Health,91.36,,0,Debit,GEL,Tbilisi,Mastercard,
+2024-10-04,Local Restaurant,Food & Drink,669.35,,2242.79,Debit,GEL,Tbilisi,Cash,Work expense
+2024-10-05,Gas Bill,Utilities,350.09,,0,Debit,GEL,Rustavi,Cash,Emergency purchase
+2024-10-05,Mobile Top-up,Utilities,314.17,,757.45,Debit,GEL,Tbilisi,Mobile Payment,Birthday gift
+2024-10-07,Eurohomemarket,Shopping,242.89,,0,Debit,GEL,Tbilisi,Visa Card,Emergency purchase
+2024-10-09,Pharmacy GPC,Health,214.8,,0,Debit,GEL,Kutaisi,Visa Card,
+2024-10-11,Bolt,Transport,701.2,,0,Debit,GEL,Rustavi,Cash,Work expense
+2024-10-12,Concert Ticket,Entertainment,24.4,,0,Debit,GEL,Rustavi,Mobile Payment,
+2024-10-12,Gym Membership,Health,402.34,,0,Debit,GEL,Kutaisi,Visa Card,
+2024-10-13,Amazon,Shopping,21.14,,0,Debit,GEL,Tbilisi,Mobile Payment,Work expense
+2024-10-13,Family Transfer,Transfer,34.29,,359.32,Debit,GEL,Tbilisi,Visa Card,Emergency purchase
+2024-10-15,Fuel Station LUKOIL,Transport,747.8,,0,Debit,GEL,Tbilisi,Mastercard,
+2024-10-16,Bus Ticket,Transport,13.23,,0,Debit,GEL,Kutaisi,Visa Card,Weekly groceries
+2024-10-16,Starbucks,Food & Drink,706.79,,0,Debit,GEL,Tbilisi,Mastercard,Emergency purchase
+2024-10-16,Water Bill,Utilities,499.35,,0,Debit,GEL,Rustavi,Cash,Birthday gift
+2024-10-17,Udemy Course,Education,446.9,,1588.82,Debit,GEL,Tbilisi,Cash,
+2024-10-17,Carrefour,Food & Drink,162.67,,0,Debit,GEL,Tbilisi,Visa Card,
+2024-10-20,Cafe Costa,Food & Drink,585.72,,0,Debit,GEL,Rustavi,Cash,
+2024-10-20,Aversi Pharmacy,Health,495.91,,0,Debit,GEL,Kutaisi,Mastercard,Weekly groceries
+2024-10-22,Steam Games,Entertainment,677.54,,0,Debit,GEL,Tbilisi,Visa Card,Weekly groceries
+2024-10-22,Steam Games,Entertainment,241.13,,0,Debit,GEL,Batumi,Cash,Weekly groceries
+2024-10-23,Concert Ticket,Entertainment,255.27,,0,Debit,GEL,Kutaisi,Mobile Payment,
+2024-10-25,Gym Membership,Health,411.13,,0,Debit,GEL,Rustavi,Visa Card,Vacation spending
+2024-10-26,Fuel Station LUKOIL,Transport,379.23,,393.61,Debit,GEL,Tbilisi,Mobile Payment,Emergency purchase
+2024-10-27,Family Transfer,Transfer,195.38,,0,Debit,GEL,Rustavi,Mastercard,Weekly groceries
+2024-10-28,Freelance Payment,Transfer,229.6,,0,Debit,GEL,Tbilisi,Visa Card,
+2024-10-29,SPAR,Food & Drink,733.36,,0,Debit,GEL,Batumi,Mastercard,Regular payment
+2024-10-30,Amazon,Shopping,212.74,,0,Debit,GEL,Tbilisi,Cash,Weekly groceries
+2024-10-31,Starbucks,Food & Drink,186.11,,0,Debit,GEL,Batumi,Cash,Vacation spending
+2024-10-31,Hospital Fee,Health,718.05,,231.95,Debit,GEL,Rustavi,Cash,Work expense
+2024-11-01,Aversi Pharmacy,Health,200.55,,0,Debit,GEL,Tbilisi,Mastercard,Regular payment
+2024-11-03,Local Restaurant,Food & Drink,685.02,,0,Debit,GEL,Tbilisi,Visa Card,Birthday gift
+2024-11-03,Gas Bill,Utilities,239.99,,0,Debit,GEL,Rustavi,Cash,
+2024-11-04,Gym Membership,Health,379.92,,0,Debit,GEL,Batumi,Mastercard,One-time purchase
+2024-11-04,Pharmacy GPC,Health,451.77,,0,Debit,GEL,Tbilisi,Visa Card,Birthday gift
+2024-11-04,Yandex Go,Transport,306.15,,0,Debit,GEL,Kutaisi,Mastercard,One-time purchase
+2024-11-04,Bank Transfer,Transfer,763.86,,0,Debit,GEL,Tbilisi,Mastercard,Birthday gift
+2024-11-04,Wolt,Food & Drink,601.56,,0,Debit,GEL,Tbilisi,Mastercard,
+2024-11-05,Pharmacy GPC,Health,122.35,,0,Debit,GEL,Kutaisi,Visa Card,Work expense
+2024-11-07,Glovo,Food & Drink,286.65,,0,Debit,GEL,Tbilisi,Visa Card,Work expense
+2024-11-08,Yandex Go,Transport,80.53,,0,Debit,GEL,Tbilisi,Visa Card,Work expense
+2024-11-10,P2P Transfer,Transfer,585.93,,0,Debit,GEL,Kutaisi,Visa Card,One-time purchase
+2024-11-11,Gas Bill,Utilities,119.97,,2426.67,Debit,GEL,Kutaisi,Mastercard,Vacation spending
+2024-11-12,Udemy Course,Education,693.92,,0,Debit,GEL,Tbilisi,Visa Card,Work expense
+2024-11-13,Cinema Amirani,Entertainment,20.69,,0,Debit,GEL,Tbilisi,Cash,Weekly groceries
+2024-11-13,Bolt Food,Food & Drink,411.04,,0,Debit,GEL,Tbilisi,Cash,
+2024-11-14,Zara,Shopping,135.64,,0,Debit,GEL,Tbilisi,Mastercard,
+2024-11-15,Pharmacy GPC,Health,187.13,,0,Debit,GEL,Batumi,Mobile Payment,
+2024-11-15,Cinema Amirani,Entertainment,372.65,,0,Debit,GEL,Tbilisi,Cash,Work expense
+2024-11-15,Fuel Station BP,Transport,128.53,,0,Debit,GEL,Batumi,Mastercard,Weekly groceries
+2024-11-15,Cafe Costa,Food & Drink,64.53,,0,Debit,GEL,Tbilisi,Mobile Payment,
+2024-11-15,Bolt,Transport,27.45,,0,Debit,GEL,Kutaisi,Mobile Payment,Birthday gift
+2024-11-16,Wolt,Food & Drink,452.56,,0,Debit,GEL,Tbilisi,Cash,Emergency purchase
+2024-11-16,SPAR,Food & Drink,182.67,,0,Debit,GEL,Kutaisi,Cash,
+2024-11-16,Aversi Pharmacy,Health,568.94,,0,Debit,GEL,Tbilisi,Mastercard,
+2024-11-18,Fuel Station LUKOIL,Transport,359.09,,950.0,Debit,GEL,Rustavi,Mobile Payment,Monthly subscription
+2024-11-18,Carrefour,Food & Drink,507.71,,0,Debit,GEL,Tbilisi,Mastercard,
+2024-11-18,Bus Ticket,Transport,453.84,,0,Debit,GEL,Kutaisi,Mobile Payment,
+2024-11-21,Book Purchase,Education,299.17,,0,Debit,GEL,Tbilisi,Mobile Payment,
+2024-11-21,Parking Fee,Transport,792.08,,0,Debit,GEL,Rustavi,Mastercard,One-time purchase
+2024-11-21,Online Subscription,Education,630.57,,0,Debit,GEL,Tbilisi,Cash,One-time purchase
+2024-11-21,Hospital Fee,Health,424.04,,0,Debit,GEL,Tbilisi,Mobile Payment,
+2024-11-21,Pharmacy GPC,Health,790.1,,0,Debit,GEL,Tbilisi,Mastercard,One-time purchase
+2024-11-22,Pharmacy GPC,Health,776.67,,0,Debit,GEL,Kutaisi,Visa Card,Weekly groceries
+2024-11-23,Electronics Store,Shopping,323.58,,0,Debit,GEL,Tbilisi,Cash,
+2024-11-23,Fuel Station LUKOIL,Transport,225.19,,0,Debit,GEL,Tbilisi,Cash,Monthly subscription
+2024-11-24,Gym Membership,Health,196.73,,0,Debit,GEL,Tbilisi,Visa Card,
+2024-11-25,Gas Bill,Utilities,215.83,,0,Debit,GEL,Tbilisi,Mobile Payment,One-time purchase
+2024-11-26,Parking Fee,Transport,783.74,,0,Debit,GEL,Kutaisi,Visa Card,
+2024-11-26,Udemy Course,Education,783.69,,0,Debit,GEL,Batumi,Mobile Payment,One-time purchase
+2024-11-28,Book Purchase,Education,682.76,,0,Debit,GEL,Tbilisi,Visa Card,Regular payment
+2024-11-28,Water Bill,Utilities,517.11,,0,Debit,GEL,Tbilisi,Cash,Weekly groceries
+2024-11-29,P2P Transfer,Transfer,715.12,,0,Debit,GEL,Batumi,Mastercard,Weekly groceries
+2024-11-30,Internet MagtiCom,Utilities,694.17,,0,Debit,GEL,Kutaisi,Mastercard,Birthday gift
+2024-11-30,Hospital Fee,Health,682.06,,0,Debit,GEL,Tbilisi,Mastercard,Emergency purchase
+2024-12-01,IT Step Academy,Education,502.15,,0,Debit,GEL,Kutaisi,Mastercard,Weekly groceries
+2024-12-03,Water Bill,Utilities,452.65,,1136.85,Debit,GEL,Rustavi,Visa Card,Birthday gift
+2024-12-03,Mobile Top-up,Utilities,302.01,,1440.73,Debit,GEL,Kutaisi,Cash,
+2024-12-03,Electricity Bill,Utilities,414.49,,0,Debit,GEL,Tbilisi,Mastercard,One-time purchase
+2024-12-04,Cinema Amirani,Entertainment,288.2,,0,Debit,GEL,Kutaisi,Cash,One-time purchase
+2024-12-04,Bank Transfer,Transfer,149.99,,0,Debit,GEL,Kutaisi,Cash,Weekly groceries
+2024-12-05,Concert Ticket,Entertainment,198.71,,0,Debit,GEL,Tbilisi,Mobile Payment,One-time purchase
+2024-12-05,Parking Fee,Transport,303.64,,84.01,Debit,GEL,Tbilisi,Cash,Monthly subscription
+2024-12-05,Freelance Payment,Transfer,,2829.56,2829.56,Credit,GEL,Batumi,Mobile Payment,Birthday gift
+2024-12-05,P2P Transfer,Transfer,6.83,,0,Debit,GEL,Rustavi,Cash,
+2024-12-06,Fuel Station LUKOIL,Transport,456.83,,0,Debit,GEL,Tbilisi,Visa Card,Vacation spending
+2024-12-07,Amazon,Shopping,585.77,,0,Debit,GEL,Rustavi,Mobile Payment,Work expense
+2024-12-07,Online Subscription,Education,696.65,,0,Debit,GEL,Kutaisi,Mobile Payment,
+2024-12-07,Parking Fee,Transport,670.64,,1284.85,Debit,GEL,Tbilisi,Cash,Vacation spending
+2024-12-08,Salary,Transfer,,948.32,948.32,Credit,GEL,Kutaisi,Mobile Payment,Birthday gift
+2024-12-10,Eurohomemarket,Shopping,649.04,,0,Debit,GEL,Rustavi,Mastercard,Regular payment
+2024-12-10,Fuel Station BP,Transport,630.21,,0,Debit,GEL,Tbilisi,Visa Card,
+2024-12-11,Steam Games,Entertainment,708.9,,0,Debit,GEL,Rustavi,Cash,Birthday gift
+2024-12-12,Aversi Pharmacy,Health,470.02,,367.38,Debit,GEL,Tbilisi,Cash,One-time purchase
+2024-12-13,Bank Transfer,Transfer,135.24,,0,Debit,GEL,Batumi,Mastercard,Birthday gift
+2024-12-13,Water Bill,Utilities,219.15,,0,Debit,GEL,Rustavi,Mobile Payment,
+2024-12-13,Parking Fee,Transport,380.48,,0,Debit,GEL,Rustavi,Visa Card,
+2024-12-14,Gas Bill,Utilities,48.54,,0,Debit,GEL,Tbilisi,Mobile Payment,Work expense
+2024-12-16,Book Purchase,Education,646.44,,0,Debit,GEL,Batumi,Visa Card,
+2024-12-16,Steam Games,Entertainment,570.31,,0,Debit,GEL,Kutaisi,Mastercard,Monthly subscription
+2024-12-17,P2P Transfer,Transfer,484.25,,0,Debit,GEL,Rustavi,Cash,Birthday gift
+2024-12-17,Netflix,Entertainment,614.53,,0,Debit,GEL,Tbilisi,Visa Card,
+2024-12-19,Aversi Pharmacy,Health,574.87,,0,Debit,GEL,Rustavi,Mobile Payment,Emergency purchase
+2024-12-20,Eurohomemarket,Shopping,148.55,,1699.38,Debit,GEL,Batumi,Visa Card,Vacation spending
+2024-12-20,Bank Transfer,Transfer,191.01,,0,Debit,GEL,Tbilisi,Mastercard,Regular payment
+2024-12-20,P2P Transfer,Transfer,170.93,,0,Debit,GEL,Tbilisi,Cash,Work expense
+2024-12-24,Aversi Pharmacy,Health,707.94,,0,Debit,GEL,Kutaisi,Mobile Payment,
+2024-12-24,Gas Bill,Utilities,169.25,,0,Debit,GEL,Tbilisi,Mastercard,Monthly subscription
+2024-12-24,Udemy Course,Education,673.32,,0,Debit,GEL,Tbilisi,Cash,Work expense
+2024-12-24,Cinema Amirani,Entertainment,23.04,,0,Debit,GEL,Rustavi,Visa Card,Vacation spending
+2024-12-26,Electronics Store,Shopping,269.38,,0,Debit,GEL,Tbilisi,Visa Card,Emergency purchase
+2024-12-26,SPAR,Food & Drink,427.25,,0,Debit,GEL,Tbilisi,Mastercard,Vacation spending
+2024-12-26,Electronics Store,Shopping,655.29,,0,Debit,GEL,Rustavi,Mobile Payment,Birthday gift
+2024-12-27,McDonald's,Food & Drink,757.27,,0,Debit,GEL,Tbilisi,Visa Card,One-time purchase
+2024-12-29,Freelance Payment,Transfer,729.59,,0,Debit,GEL,Tbilisi,Mobile Payment,Work expense
+2024-12-29,Wolt,Food & Drink,82.74,,0,Debit,GEL,Batumi,Visa Card,Vacation spending
+2024-12-29,Bank Transfer,Transfer,516.63,,0,Debit,GEL,Tbilisi,Mobile Payment,Emergency purchase
+2024-12-30,Zara,Shopping,682.66,,0,Debit,GEL,Batumi,Mastercard,Vacation spending
